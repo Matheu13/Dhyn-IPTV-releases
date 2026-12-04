@@ -9,4 +9,4 @@ Trademarks belong to their owners.
 | mysports.png | Wikimedia Commons, "MySports Logo 2026" | Public domain |
 | tring.png | Wikimedia Commons, "Tring logo" | Public domain |
 | ruutu.png | Wikimedia Commons, "Ruutu color RGB" | CC BY-SA 4.0 |
-| flosports.png, fubo.png, ncaa.png | tv-logo/tv-logos collection (misc folder) | As published there |
+| flosports.png, fubo.png, ncaa.png, vix-plus.png | tv-logo/tv-logos collection | As published there |
