@@ -1,7 +1,5 @@
 # Dhyn TV
 
-**Downloader code: 5564250**
-
 An IPTV player for **Amazon Fire TV** and **Android TV**, made for the remote.
 
 Dhyn TV comes with **no channels, films or subscriptions**. It plays the service you already have:
@@ -25,7 +23,7 @@ an Xtream Codes login, an M3U playlist or a Stalker portal from your IPTV provid
 1. On the Fire TV, install **Downloader** (by AFTVnews) from the Amazon Appstore.
 2. Allow it to install apps: **Settings › My Fire TV › Developer options › Install unknown apps › Downloader › On**.
    If you can't see Developer options, open **Settings › My Fire TV › About** and press OK on your Fire TV's name seven times.
-3. Open Downloader and type the code **5564250**. Or type the full address:
+3. Open Downloader and type this address:
 
    ```
    https://github.com/Matheu13/Dhyn-IPTV-releases/releases/download/stable/dhyn-tv.apk
